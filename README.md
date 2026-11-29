@@ -1,4 +1,6 @@
+## 🚀 Live Demo
 
+[Click Here to Open Student Score Predictor](https://student-score-predictor-cifstxn9y65r2q3sxrzhca.streamlit.app/)
 # Student Score Prediction Using Machine Learning
 
 ## Project Overview
