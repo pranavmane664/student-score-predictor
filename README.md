@@ -51,5 +51,11 @@ This project demonstrates basic machine learning,
 model evaluation, data visualization, and deployment
 skills for student score prediction.
 
-## Author
-Pranav Mane
+
+## 👨‍💻 Author
+
+**Pranav Pradip Mane**
+
+BCA Graduate | 2026
+
+**GitHub:** [pranavmane664](https://github.com/pranavmane664)
