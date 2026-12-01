@@ -1,7 +1,7 @@
-## 🚀 Live Demo
 
-[Click Here to Open Student Score Predictor](https://student-score-predictor-cifstxn9y65r2q3sxrzhca.streamlit.app/)
-# Student Score Prediction Using Machine Learning
+## 🚀 Live Dashboard
+
+[🌐 Click Here to View Live Student Score Predictor Dashboard](https://student-score-predictor-lyrcug6abvfwoaylhfssve.streamlit.app/)
 
 ## Project Overview
 This project predicts students' final examination scores
