@@ -56,6 +56,6 @@ skills for student score prediction.
 
 **Pranav Pradip Mane**
 
-BCA Graduate | 2026
-
 **GitHub:** [pranavmane664](https://github.com/pranavmane664)
+
+BCA Graduate | Python | SQL | Data Analytics | Machine Learning
